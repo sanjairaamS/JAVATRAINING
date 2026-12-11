@@ -10,7 +10,8 @@ public class oddoreven {
         } else {
             System.out.println("odd");
 
-        }
+        } sc.close();
+
     }
     
 }
